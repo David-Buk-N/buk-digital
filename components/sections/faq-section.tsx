@@ -30,7 +30,7 @@ function buildFaqs(currency: Currency) {
     {
       question: "Do I own my website and domain?",
       answer:
-        "Yes. The domain is registered in your name and the website is yours once paid in full. If you ever choose to move, we'll hand over everything you need. Full detail is in our Terms & Conditions.",
+        "Yes, for the domain: it is registered and managed for you in your company or business details. Website ownership depends on the service agreement. A standard monthly website remains part of the managed service, while an expressly client-owned custom web application is transferred once paid in full. Your proposal and Terms & Conditions confirm the ownership and handover terms.",
     },
     {
       question: "Why are branding and custom solutions quoted?",

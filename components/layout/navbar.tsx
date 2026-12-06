@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { LogoMark } from "@/components/layout/logo";
@@ -13,6 +14,18 @@ const links = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+
+  useEffect(() => {
+    if (!open) return;
+
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [open]);
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background print:hidden">
@@ -27,7 +40,8 @@ export function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-[0.9375rem] font-medium underline-offset-[6px] transition-colors hover:text-primary hover:underline"
+              aria-current={pathname === link.href ? "page" : undefined}
+              className="text-[0.9375rem] font-medium underline-offset-[6px] transition-colors aria-[current=page]:text-primary aria-[current=page]:underline hover:text-primary hover:underline"
             >
               {link.label}
             </Link>
@@ -41,7 +55,8 @@ export function Navbar() {
           type="button"
           className="inline-flex size-11 items-center justify-center rounded-md md:hidden"
           aria-expanded={open}
-          aria-label="Toggle menu"
+          aria-controls="mobile-navigation"
+          aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
@@ -49,13 +64,14 @@ export function Navbar() {
       </nav>
 
       {open && (
-        <div className="border-t border-border pb-5 md:hidden">
+        <div id="mobile-navigation" className="border-t border-border pb-5 md:hidden">
           <div className="wrap flex flex-col">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="border-b border-border py-3.5 font-medium"
+                aria-current={pathname === link.href ? "page" : undefined}
+                className="border-b border-border py-3.5 font-medium aria-[current=page]:text-primary"
                 onClick={() => setOpen(false)}
               >
                 {link.label}
