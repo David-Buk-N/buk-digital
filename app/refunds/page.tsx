@@ -74,8 +74,12 @@ export default function RefundsPage() {
           Part-months are not refunded.
         </li>
         <li>
-          We will help you move your website to another provider and will
-          provide a copy of your site files and content.
+          We will help you move a website you are entitled to take to another
+          provider. For a standard website that remains the property of Buk
+          Digital, you must first pay the website transfer or buyout amount
+          agreed in your quote or in writing. Once the applicable amount is
+          paid, we provide your site files and content and reasonable
+          handover assistance.
         </li>
         <li>
           Once the service ends, we stop hosting, backups and updates. Keep your
