@@ -15,7 +15,7 @@ function HeroRings() {
     <svg
       viewBox="0 0 1000 1000"
       fill="none"
-      className="absolute -right-[32rem] -top-[14rem] size-[64rem] text-white opacity-45 sm:-right-[22rem] lg:-right-[12rem] lg:-top-[10rem] lg:opacity-100"
+      className="float-gently absolute -right-[32rem] -top-[14rem] size-[64rem] text-white opacity-45 sm:-right-[22rem] lg:-right-[12rem] lg:-top-[10rem] lg:opacity-100"
     >
       {[150, 250, 350, 450].map((radius) => (
         <circle key={radius} cx="500" cy="500" r={radius} stroke="currentColor" strokeOpacity="0.2" strokeWidth="1.5" />

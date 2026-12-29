@@ -33,14 +33,15 @@ const reasons = [
  */
 export function WhyBukDigital({ tone = "dark" }: { tone?: "dark" | "paper" }) {
   return (
-    <section className={cn(tone === "dark" ? "dark py-16 sm:py-24" : "pb-20 sm:pb-28")}>
+    <section
+      className={cn(
+        "scroll-reveal",
+        tone === "dark" ? "dark py-16 sm:py-24" : "pb-20 sm:pb-28"
+      )}
+    >
       <div className="wrap">
         <div className="grid gap-5 lg:grid-cols-2 lg:items-end lg:gap-24">
           <h2 className="display-lg">Why partner with Buk Digital?</h2>
-          <p className="lead-text max-w-xl">
-            One partner who understands your business, so you can get on with
-            running it.
-          </p>
         </div>
         <div className="mt-12 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
           {reasons.map((reason) => (

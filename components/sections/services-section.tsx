@@ -15,7 +15,10 @@ const capabilities = [
 
 export function ServicesSection({ currency }: { currency: Currency }) {
   return (
-    <section id="services" className="scroll-mt-16 py-20 sm:py-28">
+    <section
+      id="services"
+      className="scroll-reveal scroll-mt-16 py-20 sm:py-28"
+    >
       <div className="wrap grid gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] lg:gap-24">
         <div>
           <p className="eyebrow text-primary">Services</p>

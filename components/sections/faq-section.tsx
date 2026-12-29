@@ -48,7 +48,7 @@ export function FaqSection({ currency }: { currency: Currency }) {
   const faqs = buildFaqs(currency);
 
   return (
-    <section className="wrap py-20 sm:py-28">
+    <section className="scroll-reveal wrap py-20 sm:py-28">
       <div className="grid gap-8 lg:grid-cols-2 lg:gap-24">
         <h2 className="display-lg">Common questions</h2>
         <Accordion type="single" collapsible className="border-t-2 border-foreground">

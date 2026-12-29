@@ -27,7 +27,7 @@ const steps = [
 
 export function ProcessSection() {
   return (
-    <section className="dark py-20 sm:py-28">
+    <section className="scroll-reveal dark py-20 sm:py-28">
       <div className="wrap">
         <div className="grid gap-5 lg:grid-cols-2 lg:items-end lg:gap-24">
           <div>

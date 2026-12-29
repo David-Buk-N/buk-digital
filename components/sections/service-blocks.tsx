@@ -68,7 +68,7 @@ export function ServiceBlocks({ currency }: { currency: Currency }) {
           key={category.id}
           id={category.id}
           aria-labelledby={`${category.id}-title`}
-          className="grid scroll-mt-16 gap-8 border-t-2 border-foreground py-12 lg:grid-cols-2 lg:gap-24 lg:py-16"
+          className="scroll-reveal grid scroll-mt-16 gap-8 border-t-2 border-foreground py-12 lg:grid-cols-2 lg:gap-24 lg:py-16"
         >
           <div>
             <h2 id={`${category.id}-title`} className="eyebrow text-primary">

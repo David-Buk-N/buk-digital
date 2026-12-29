@@ -31,7 +31,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border bg-background print:hidden">
       <nav className="wrap flex h-16 items-center justify-between" aria-label="Main">
         <Link href="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <LogoMark className="text-primary" />
+          <LogoMark className="size-[2.66rem] text-primary" />
           <span className="text-lg font-bold tracking-[-0.02em]">Buk Digital</span>
         </Link>
 
