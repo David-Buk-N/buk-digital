@@ -1,8 +1,8 @@
 # Buk Digital — Website
 
 Marketing site for Buk Digital, a digital consulting and solutions partner:
-company branding and setup, web design and hosting, and custom solutions, all
-sold through a free consultation.
+custom business solutions, web development and hosting, and digital marketing
+and media, all sold through a free consultation.
 
 Built with **Next.js (App Router) + Tailwind CSS + shadcn/ui + motion +
 lucide-react**, assembled from 21st.dev-style community components

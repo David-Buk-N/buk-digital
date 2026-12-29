@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return pageMetadata({
     title: "Services",
-    description: `Company branding and setup, web design and hosting from ${monthly}/month, and custom technology solutions quoted to your needs. Book a free consultation with Buk Digital.`,
+    description: `Custom business solutions, web development and hosting from ${monthly}/month, and digital marketing and media services. Book a free consultation with Buk Digital.`,
     path: "/services",
   });
 }
@@ -38,11 +38,10 @@ export default async function ServicesPage() {
         </h1>
         <div>
           <p className="text-lg leading-relaxed text-muted-foreground">
-            From establishing your brand to building your digital presence and
-            developing custom technology solutions, Buk Digital helps your
-            business navigate the digital world with confidence. We work
-            alongside you to understand your goals and deliver solutions that
-            support your growth.
+            From CRM, ERP and AI solutions to web development, hosting and
+            digital marketing, Buk Digital helps your business navigate the
+            digital world with confidence. We work alongside you to understand
+            your goals and deliver solutions that support your growth.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
             <Button size="lg" asChild>

@@ -32,11 +32,13 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [
     "digital consulting",
-    "branding",
-    "web design",
+    "CRM solutions",
+    "ERP solutions",
+    "AI automation",
+    "web development",
     "managed web hosting",
-    "custom software",
-    "business automation",
+    "digital marketing",
+    "media production",
     "South Africa",
   ],
   openGraph: {

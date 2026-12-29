@@ -7,6 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { ConsentFields } from "@/components/forms/consent-fields";
+import { siteConfig } from "@/lib/site";
 
 interface FormErrors {
   name?: string;
@@ -64,7 +65,7 @@ export function ContactForm() {
     } catch {
       setErrors({
         submit:
-          "We couldn't reach the server. Please try again, or WhatsApp us on +27 64 649 5045.",
+          `We couldn't reach the server. Please try again, or WhatsApp us on ${siteConfig.phone}.`,
       });
     } finally {
       setSubmitting(false);

@@ -33,9 +33,8 @@ export default function BookPage() {
       <div>
         <h1 className="display-xl">Let&apos;s talk about your business</h1>
         <p className="lead-text mt-6 max-w-lg">
-          Whether you&apos;re starting a new business, improving your online
-          presence or looking for a custom technology solution, we&apos;re here
-          to help.
+          Whether you need a business system, a new website or help reaching
+          your audience, we&apos;re here to help.
         </p>
         <p className="mt-4 max-w-lg leading-relaxed text-muted-foreground">
           Book a complimentary consultation with Buk Digital. We&apos;ll get to

@@ -5,13 +5,13 @@ import type { Price } from "@/lib/currency";
  * services section, the services page and the footer links.
  *
  * Every service is sold through a free consultation, so every call to action
- * leads to the booking page. Only Web Design & Hosting shows a price, and only
- * as a starting point: scope and final price are agreed after the
+ * leads to the booking page. Only Web Development & Hosting shows a price,
+ * and only as a starting point: scope and final price are agreed after the
  * consultation.
  */
 
 /**
- * The starting monthly price for Web Design & Hosting. The rand price is what
+ * The starting monthly price for Web Development & Hosting. The rand price is what
  * we invoice; the dollar price is shown to visitors outside South Africa.
  */
 export const startingMonthly: Price = { zar: 499.99, usd: 29.99 };
@@ -35,37 +35,39 @@ export interface ServiceCategory {
 
 export const serviceCategories: ServiceCategory[] = [
   {
-    id: "company-branding",
+    id: "custom-business-solutions",
     number: "01",
-    name: "Company Branding & Setup",
-    tagline:
-      "A professional, credible brand that looks established from day one.",
+    name: "Custom Business Solutions",
+    tagline: "Technology tailored to the way your business works.",
     description:
-      "For new and existing businesses: we build a consistent brand identity and set up the email, domain and digital basics a credible business runs on.",
+      "We help you choose and implement practical systems for your business, from CRM and ERP solutions to AI-powered automations and custom software.",
     includes: [
-      "Brand strategy and consultation",
-      "Logo design",
-      "Corporate identity development",
-      "Brand guidelines",
-      "Colour palettes and typography",
-      "Business profiles and presentations",
-      "Digital business setup",
-      "Professional email setup",
-      "Domain registration and configuration",
-      "Social media branding",
-      "Brand repositioning",
+      "CRM solutions",
+      "ERP solutions",
+      "AI automations and solutions",
+      "Custom software development",
+      "Web applications",
+      "Business process automation",
+      "Client portals",
+      "Booking and scheduling systems",
+      "Custom dashboards and reporting",
+      "API integrations",
+      "Digital transformation consulting",
     ],
-    pricing: null,
-    cta: { label: "Let's Build Your Brand", href: "/book" },
+    pricing: {
+      kind: "quoted",
+      text: "Tailored solutions. Quoted according to your specific business needs.",
+    },
+    cta: { label: "Let's Discuss Your Project", href: "/book" },
   },
   {
-    id: "web-design-hosting",
+    id: "web-development-hosting",
     number: "02",
-    name: "Web Design & Hosting",
+    name: "Web Development and Hosting",
     tagline:
-      "A professional online presence, without the hassle of running it yourself.",
+      "A professionally built and managed website, without the hassle of running it yourself.",
     description:
-      "We design, build, host and look after your website, so you never have to manage your own digital infrastructure.",
+      "We design, develop, host and maintain your website, giving your business a reliable online home and ongoing technical support.",
     includes: [
       "Professional website design and development",
       "Responsive, mobile-friendly websites",
@@ -82,31 +84,27 @@ export const serviceCategories: ServiceCategory[] = [
     cta: { label: "Let's Build Your Website", href: "/book" },
   },
   {
-    id: "custom-solutions",
+    id: "digital-marketing-media",
     number: "03",
-    name: "Custom Solutions",
-    tagline: "Technology built around the way your business works.",
+    name: "Digital Marketing and Media",
+    tagline: "Digital campaigns and content that help your business get noticed.",
     description:
-      "Tell us the problem, not the technology. We'll work out what solves it — from automating a single workflow to building a full client portal.",
+      "Build your online visibility with digital marketing and media services shaped around your audience, goals and budget.",
     includes: [
-      "Custom software development",
-      "Web applications",
-      "CRM implementation",
-      "Business process automation",
-      "AI-powered business solutions",
-      "Client portals",
-      "Booking and scheduling systems",
-      "Custom dashboards and reporting",
-      "API integrations",
-      "Internal business management systems",
-      "Digital transformation consulting",
-      "Workflow optimisation",
+      "Digital marketing strategy",
+      "Search engine optimisation",
+      "Social media strategy and management",
+      "Digital campaign planning",
+      "Content creation",
+      "Graphic and visual media",
+      "Video and promotional media",
+      "Campaign performance reporting",
     ],
     pricing: {
       kind: "quoted",
-      text: "Tailored solutions. Quoted according to your specific business needs.",
+      text: "Scoped to your goals, channels and content needs, then quoted before work begins.",
     },
-    cta: { label: "Let's Discuss Your Project", href: "/book" },
+    cta: { label: "Let's Plan Your Marketing", href: "/book" },
   },
 ];
 

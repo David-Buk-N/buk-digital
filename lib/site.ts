@@ -2,14 +2,14 @@ export const siteConfig = {
   name: "Buk Digital",
   tagline: "Your digital partner. Built around your business.",
   description:
-    "Your dedicated digital partner. Buk Digital provides business branding, web design, managed hosting and custom technology solutions to help businesses establish and grow their digital presence.",
+    "Your dedicated digital partner. Buk Digital provides custom business solutions, web development and hosting, and digital marketing and media to help businesses grow.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://bukdigital.co.za",
-  phone: "+27 64 649 5045",
-  phoneHref: "tel:+27646495045",
-  email: "bukasa.get@gmail.com",
-  emailHref: "mailto:bukasa.get@gmail.com",
+  phone: "064 649 5046",
+  phoneHref: "tel:+27646495046",
+  email: "info@bukdigital.co.za",
+  emailHref: "mailto:info@bukdigital.co.za",
   whatsappHref:
-    "https://wa.me/27646495045?text=Hi%20Buk%20Digital%2C%20I%27d%20like%20to%20chat%20about%20a%20project.",
+    "https://wa.me/27646495046?text=Hi%20Buk%20Digital%2C%20I%27d%20like%20to%20chat%20about%20a%20project.",
   location: "South Africa",
   /**
    * The free consultation, booked through Google Calendar appointment

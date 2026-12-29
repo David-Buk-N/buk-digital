@@ -5,12 +5,12 @@ import { serviceCategories } from "@/lib/services";
 import type { Currency } from "@/lib/currency";
 
 const capabilities = [
-  "Brand strategy & logos",
-  "Business email & domains",
-  "Websites & managed hosting",
-  "Maintenance & support",
-  "CRM & automation",
-  "Client portals & dashboards",
+  "CRM solutions",
+  "ERP solutions",
+  "AI automations & solutions",
+  "Web development & hosting",
+  "Digital marketing strategy",
+  "Content creation & media",
 ];
 
 export function ServicesSection({ currency }: { currency: Currency }) {

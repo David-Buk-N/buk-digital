@@ -123,11 +123,7 @@ export function ServiceFinePrint({ currency }: { currency: Currency }) {
             </>
           )}{" "}
           Every quote states whether VAT applies. Monthly fees are billed
-          monthly in advance and can be cancelled at any time — see our{" "}
-          <Link href="/refunds" className="underline underline-offset-2">
-            Refund &amp; Cancellation Policy
-          </Link>
-          .
+          monthly in advance and can be cancelled at any time.
         </p>
         <p>
           {price}/month is a starting price, and not every service listed is

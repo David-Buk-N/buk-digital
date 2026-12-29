@@ -76,8 +76,8 @@ export function Footer() {
               <span className="text-xl font-bold tracking-[-0.02em]">Buk Digital</span>
             </div>
             <p className="mt-3 max-w-xs text-sm text-muted-foreground">
-              Your digital partner for branding, websites and custom
-              technology, in South Africa and beyond.
+              Your partner for business solutions, web development and digital
+              marketing, in South Africa and beyond.
             </p>
             {socialLinks.length > 0 && (
               <div className="mt-4 flex gap-3">

@@ -1,11 +1,16 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-/** The ring-and-dot mark. Takes its colour from the surrounding text colour. */
+/** The Buk Digital badge used beside the wordmark. */
 export function LogoMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 24 24" className={cn("size-7", className)} aria-hidden="true">
-      <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2.5" />
-      <circle cx="12" cy="12" r="4" fill="currentColor" />
-    </svg>
+    <Image
+      src="/buk-digital-logo.png"
+      alt=""
+      width={768}
+      height={768}
+      className={cn("size-7 shrink-0", className)}
+      aria-hidden="true"
+    />
   );
 }

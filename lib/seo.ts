@@ -3,7 +3,7 @@ import { siteConfig } from "@/lib/site";
 import { serviceCategories } from "@/lib/services";
 
 export const homeTitle =
-  "Buk Digital | Digital Consulting, Branding, Websites & Custom Solutions";
+  "Buk Digital | Business Solutions, Web Development & Digital Marketing";
 
 /**
  * Title, description, canonical URL and social cards for one page.

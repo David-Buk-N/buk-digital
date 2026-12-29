@@ -46,21 +46,20 @@ export default function TermsPage() {
       <p>We provide some or all of the following, as set out in your quote:</p>
       <ul>
         <li>
-          <strong>Company Branding &amp; Setup</strong> — branding and visual identity,
-          logo design, brand guidelines, business setup and related
-          documentation
+          <strong>Custom Business Solutions</strong> — CRM and ERP solutions,
+          AI automations, custom software, integrations, dashboards and related
+          business systems
         </li>
         <li>
-          <strong>Web Design &amp; Hosting</strong> — website design and development,
-          domain registration, professional email, hosting, SSL, maintenance
-          and optional ongoing support
+          <strong>Web Development and Hosting</strong> — website design and
+          development, domain registration, professional email, hosting, SSL,
+          maintenance and optional ongoing support
         </li>
         <li>
-          <strong>Custom Solutions</strong> — web applications, custom
-          software, CRM and automation, business management systems, API
-          integrations, dashboards and internal tools
+          <strong>Digital Marketing and Media</strong> — digital marketing
+          strategy, search engine optimisation, social media, campaigns,
+          content creation and promotional media
         </li>
-        <li>Technology consulting and digital audits</li>
       </ul>
 
       <h2 id="quotes">4. Quotes and proposals</h2>

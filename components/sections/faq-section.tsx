@@ -25,7 +25,7 @@ function buildFaqs(currency: Currency) {
     },
     {
       question: "How much does a website cost?",
-      answer: `Web design and hosting starts from ${monthly} a month. Your final price depends on what your website needs, such as the number of pages, features and integrations, and is confirmed in your proposal before any work starts. Monthly fees are billed in advance and you can cancel at any time.`,
+      answer: `Web development and hosting starts from ${monthly} a month. Your final price depends on what your website needs, such as the number of pages, features and integrations, and is confirmed in your proposal before any work starts. Monthly fees are billed in advance and you can cancel at any time.`,
     },
     {
       question: "Do I own my website and domain?",
@@ -33,9 +33,9 @@ function buildFaqs(currency: Currency) {
         "Yes, for the domain: it is registered and managed for you in your company or business details. Website ownership depends on the service agreement. A standard monthly website remains part of the managed service, while an expressly client-owned custom web application is transferred once paid in full. Your proposal and Terms & Conditions confirm the ownership and handover terms.",
     },
     {
-      question: "Why are branding and custom solutions quoted?",
+      question: "Why are custom business solutions and digital marketing quoted?",
       answer:
-        "Because no two businesses need the same thing. A logo refresh and a full brand identity aren't the same job, and neither are a simple automation and a client portal. We scope the work with you first, then give you a fixed quote before anything starts — no surprises later.",
+        "The right CRM, ERP or automation depends on how your business works, and marketing scope depends on your goals, channels and content needs. We scope the work with you first, then give you a clear quote before anything starts.",
     },
     {
       question: "Do you work with businesses outside South Africa?",
