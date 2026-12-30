@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site";
 
 export function CtaBand() {
   return (
-    <section className="scroll-reveal">
+    <section className="scroll-reveal wrap py-20 sm:py-28">
       <div className="grid lg:grid-cols-[minmax(0,1.35fr)_minmax(20rem,0.9fr)]">
         <div className="dark flex flex-col justify-center py-14 sm:py-16 lg:py-20">
           <div className="wrap">

@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Mail, Phone } from "lucide-react";
 import { LogoMark } from "@/components/layout/logo";
 import { siteConfig } from "@/lib/site";
-import { serviceLinks } from "@/lib/services";
 import {
   addressOneLine,
   legalEntity,
@@ -69,7 +68,7 @@ export function Footer() {
   return (
     <footer className="dark print:hidden">
       <div className="wrap py-16 sm:py-20">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-2.5">
               <LogoMark />
@@ -95,22 +94,6 @@ export function Footer() {
                 ))}
               </div>
             )}
-          </div>
-
-          <div>
-            <h3 className="eyebrow text-muted-foreground">Services</h3>
-            <ul className="mt-4 space-y-2.5">
-              {serviceLinks.map((link) => (
-                <li key={link.label}>
-                  <Link
-                    href={link.href}
-                    className="text-[0.9375rem] underline-offset-4 hover:underline"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </div>
 
           <div>
